@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — BlurMock</title>
+  <link rel="icon" type="image/png" href="assets/icon-32.png" />
+  <link rel="alternate" hreflang="zh-CN" href="privacy.zh-CN.html" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="privacy.html">
+        <img src="assets/icon-128.png" alt="BlurMock icon" />
+        <span>BlurMock</span>
+      </a>
+      <nav class="nav-links">
+        <a href="privacy.html">Privacy</a>
+        <a href="privacy.zh-CN.html" hreflang="zh-CN" lang="zh-CN">中文</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="legal-wrap">
+    <article class="legal-card">
+      <h1>Privacy Policy</h1>
+      <div class="legal-meta">Applies to BlurMock 0.1.0 for Chrome, Microsoft Edge and Firefox · Effective date: December 5, 2026 · Contact: <a href="mailto:support@blurmock.com">support@blurmock.com</a></div>
+
+      <p>BlurMock is a browser extension with a single purpose: hiding sensitive content on web pages before you take a screenshot, record a demo or share your screen. Everything it does happens inside your browser. Your page content and screenshots never leave your device.</p>
+
+      <h2>1. Data we do not collect</h2>
+      <ul>
+        <li>BlurMock does not collect, transmit, store on any server, or sell any data: no browsing history, page text, form inputs, passwords, screenshots or files.</li>
+        <li>There are no analytics, tracking pixels, ad SDKs or telemetry in the extension.</li>
+        <li>There are no user accounts and no cloud sync.</li>
+      </ul>
+
+      <h2>2. What BlurMock does on your device</h2>
+      <ul>
+        <li><strong>Blur and demo data:</strong> blurring and the fake-data replacement run inside the current tab using code bundled in the extension. To replace names, emails, phone numbers and amounts, BlurMock reads the page text in that tab; the text is processed in place and is not stored or sent anywhere.</li>
+        <li><strong>Saved site rules:</strong> when you blur elements on a site, BlurMock saves the site address (for example <code>https://example.com</code>) and the CSS selectors of the blurred elements, together with your on/off settings, in the browser's local extension storage (<code>storage.local</code>). Areas you blur by dragging a box are not saved. You can clear a site's rules from the extension popup at any time, and uninstalling the extension removes all of them.</li>
+        <li><strong>Full-page screenshots:</strong> taken only when you click "Full-page screenshot" in the popup or press the shortcut (<code>Alt+Shift+S</code> by default). The visible part of the page is captured step by step (<code>tabs.captureVisibleTab</code>), stitched into one PNG in the tab, and saved through your browser's normal download. Images are never uploaded.</li>
+      </ul>
+
+      <h2>3. Permissions</h2>
+      <ul>
+        <li><code>activeTab</code> and <code>scripting</code>: used only when you click the BlurMock icon or press a BlurMock shortcut, to run BlurMock's own bundled script in the current tab (blur, demo data, screenshot).</li>
+        <li><code>storage</code>: keeps your per-site blur rules and settings in local extension storage, as described above.</li>
+        <li>Optional site access (<code>http://*/*</code>, <code>https://*/*</code>, declared as optional): no site access is granted at install. BlurMock asks for one site only when you click "Allow this site" in the popup, so your saved blurs re-apply automatically after reloads and page changes on that site. You can revoke it in the browser's extension settings.</li>
+      </ul>
+
+      <h2>4. No network access</h2>
+      <p>BlurMock makes no network requests at all. This version has no paid features, no license keys and no accounts, so nothing is ever sent for verification or billing. If a future version adds anything that sends data off your device, we will update this policy and the store data disclosures before that version is released, and say exactly what is sent and why.</p>
+
+      <h2>5. Store policies</h2>
+      <p>BlurMock's use of information received from browser APIs complies with the Chrome Web Store User Data Policy, including the Limited Use requirements, and with the Microsoft Edge Add-ons developer policies: data is used only to provide the masking and screenshot features you trigger, is never transferred to third parties, and is never used for advertising or profiling. The Firefox version declares that it collects no data (<code>data_collection_permissions: none</code>).</p>
+
+      <h2>6. Contact</h2>
+      <p>Questions about this policy or a privacy concern: <a href="mailto:support@blurmock.com">support@blurmock.com</a>.</p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 BlurMock · Support: <a href="mailto:support@blurmock.com">support@blurmock.com</a></div>
+      <div class="footer-links">
+        <a href="privacy.zh-CN.html" hreflang="zh-CN" lang="zh-CN">隐私政策（中文）</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

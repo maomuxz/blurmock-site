@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>隐私政策 — BlurMock</title>
+  <link rel="icon" type="image/png" href="assets/icon-32.png" />
+  <link rel="alternate" hreflang="en" href="privacy.html" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="privacy.zh-CN.html">
+        <img src="assets/icon-128.png" alt="BlurMock 图标" />
+        <span>BlurMock</span>
+      </a>
+      <nav class="nav-links">
+        <a href="privacy.zh-CN.html">隐私政策</a>
+        <a href="privacy.html" hreflang="en" lang="en">English</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="legal-wrap">
+    <article class="legal-card">
+      <h1>隐私政策</h1>
+      <div class="legal-meta">适用于 BlurMock 0.1.0（Chrome、Microsoft Edge、Firefox）· 生效日期：2026 年 12 月 5 日 · 联系方式：<a href="mailto:support@blurmock.com">support@blurmock.com</a></div>
+
+      <p>BlurMock 是一个浏览器扩展，只做一件事：在你截图、录屏、共享屏幕之前，把网页上的敏感内容藏起来。它做的所有事情都在你的浏览器里完成，网页内容和截图不会离开你的设备。</p>
+
+      <h2>1. 我们不收集的数据</h2>
+      <ul>
+        <li>BlurMock 不收集、不传输、不在任何服务器上保存、也不出售任何数据，包括浏览记录、网页文字、表单内容、密码、截图和文件。</li>
+        <li>扩展里没有统计分析、追踪像素、广告 SDK 或任何遥测。</li>
+        <li>没有用户账号，也没有云同步。</li>
+      </ul>
+
+      <h2>2. BlurMock 在你设备上做什么</h2>
+      <ul>
+        <li><strong>打码和假数据：</strong>模糊和假数据替换都由扩展自带的代码在当前标签页里执行。为了替换姓名、邮箱、电话和金额，BlurMock 会读取该标签页的网页文字，就地处理，不保存、不发送到任何地方。</li>
+        <li><strong>保存的网站规则：</strong>你在某个网站上打码后，BlurMock 会把网站地址（例如 <code>https://example.com</code>）和被打码元素的 CSS 选择器，连同你的开关设置，保存在浏览器的扩展本地存储（<code>storage.local</code>）里。拖框打码的区域不会保存。你随时可以在扩展面板里清除某个网站的规则，卸载扩展会把它们全部删除。</li>
+        <li><strong>整页长截图：</strong>只有你在面板里点"整页长截图"或按快捷键（默认 <code>Alt+Shift+S</code>）时才会截图。扩展分段截取页面可见部分（<code>tabs.captureVisibleTab</code>），在标签页里拼成一张 PNG，再通过浏览器的普通下载保存到你的电脑。图片不会上传。</li>
+      </ul>
+
+      <h2>3. 权限说明</h2>
+      <ul>
+        <li><code>activeTab</code> 和 <code>scripting</code>：只在你点 BlurMock 图标或按 BlurMock 快捷键时使用，用来在当前标签页运行扩展自带的脚本（打码、假数据、截图）。</li>
+        <li><code>storage</code>：按上文所述，在扩展本地存储里保存各网站的打码规则和设置。</li>
+        <li>可选的网站访问权限（<code>http://*/*</code>、<code>https://*/*</code>，只声明为可选）：安装时不授予任何网站权限。只有你在面板里点"允许访问本站"时，BlurMock 才申请这一个网站的权限，让你保存的打码在该网站刷新、换页后自动恢复。你可以随时在浏览器的扩展设置里收回。</li>
+      </ul>
+
+      <h2>4. 不联网</h2>
+      <p>BlurMock 不发起任何网络请求。当前版本没有付费功能、没有授权码（License Key）、没有账号，所以不会为校验或计费发送任何东西。如果以后的版本加入任何会把数据发出你设备的功能，我们会在那个版本发布之前更新本政策和商店里的数据披露，并写清楚发送什么、为什么发送。</p>
+
+      <h2>5. 商店政策</h2>
+      <p>BlurMock 对浏览器 API 所得信息的使用遵守 Chrome 应用商店用户数据政策（包括"有限使用"要求）和 Microsoft Edge 加载项开发者政策：数据只用于提供你主动触发的打码和截图功能，不转给任何第三方，不用于广告或用户画像。Firefox 版本声明不收集任何数据（<code>data_collection_permissions: none</code>）。</p>
+
+      <h2>6. 联系我们</h2>
+      <p>对本政策有疑问或想反映隐私问题，请发邮件到 <a href="mailto:support@blurmock.com">support@blurmock.com</a>。</p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 BlurMock · 支持邮箱：<a href="mailto:support@blurmock.com">support@blurmock.com</a></div>
+      <div class="footer-links">
+        <a href="privacy.html" hreflang="en" lang="en">Privacy Policy (English)</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
